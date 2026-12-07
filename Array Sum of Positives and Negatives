@@ -1,0 +1,28 @@
+#include <stdio.h>
+
+int main()
+{
+    int i, n;
+    int A[100];
+    int positiveSum = 0, negativeSum = 0;
+
+    scanf("%d", &n);
+
+    for (i = 0; i < n; i++)
+    {
+        scanf("%d", &A[i]);
+    }
+
+    for (i = 0; i < n; i++)
+    {
+        if (A[i] > 0)
+            positiveSum += A[i];
+        else if (A[i] < 0)
+            negativeSum += A[i];
+    }
+
+    printf("%d\n", positiveSum);
+    printf("%d\n", negativeSum);
+
+    return 0;
+}
